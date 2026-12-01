@@ -39,7 +39,7 @@ bazel_dep(name = "rules_shell", version = "0.10.0")
 bazel_dep(name = "abseil-cpp", version = "20260817.0")
 bazel_dep(name = "protobuf", version = "36.2")
 bazel_dep(name = "mboworks_mbo", version = "0.16.0")
-bazel_dep(name = "zstd", version = "1.5.7.bcr.3")
+bazel_dep(name = "zstd", version = "1.6.0")
 
 # Test-only deps.
 bazel_dep(name = "googletest", version = "1.18.0.bcr.1", dev_dependency = True)
