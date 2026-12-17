@@ -82,6 +82,9 @@ link settings and warning policy:
 try-import %workspace%/carve.bazelrc
 ```
 
+When upgrading to rules_cc 0.2.30 or later on macOS, refresh your copy of
+`carve.bazelrc` to enable LLVM libtool flags for target and host archives.
+
 The fragment is part of every source archive. The consumer registers the
 matching toolchain because `toolchains_llvm` only permits its toolchain
 extension in the root module. Bazel's `include()` likewise cannot load a

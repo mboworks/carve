@@ -6,6 +6,8 @@ follows [SemVer](https://semver.org/).
 
 ## [Unreleased]
 
+- Enable macOS libtool archive flags for root and consumer builds with rules_cc 0.2.30.
+
 - Upgrade development and consumer configuration to toolchains_llvm 1.12.0 and LLVM 23.1.4,
   including matching full static-development archives and bundled LLD on Linux and macOS.
 
