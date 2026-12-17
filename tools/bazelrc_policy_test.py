@@ -34,6 +34,11 @@ class BazelrcPolicyTest(unittest.TestCase):
             if line.strip() and not line.lstrip().startswith("#")
         }
 
+    def test_macos_archives_use_libtool_flags_for_target_and_host(self):
+        for lines in (self.root_lines, self.public_lines):
+            self.assertIn("common --enable_platform_specific_config", lines)
+            self.assertIn("common:macos --features=libtool --host_features=libtool", lines)
+
     def test_c_and_cpp_warnings_are_errors_for_target_and_host(self):
         self.assertIn(
             "common --copt=-Wall --copt=-Werror --cxxopt=-Wall --cxxopt=-Werror",

@@ -8,6 +8,8 @@ common --enable_platform_specific_config
 
 # macOS tweaks for the prebuilt LLVM/Clang archives.
 common --apple_platform_type=macos
+# rules_cc 0.2.30 defaults to ar flags even when toolchains_llvm uses libtool.
+common:macos --features=libtool --host_features=libtool
 common:macos --features=-macos_default_link_flags
 common:macos --features=-supports_dynamic_linker
 common:macos --linkopt=-framework --linkopt=CoreFoundation --host_linkopt=-framework --host_linkopt=CoreFoundation
