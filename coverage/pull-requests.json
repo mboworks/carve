@@ -13,9 +13,9 @@
   },
   {
     "number": 161,
-    "state": "open",
-    "merged_at": null,
-    "merge_commit_sha": "f9ea4458866e50af42a575f765e74c40394c43c7"
+    "state": "closed",
+    "merged_at": "2026-12-30T11:02:40Z",
+    "merge_commit_sha": "1c93d6b0ae3ae36b25734c727b82c9f55ec0dd14"
   },
   {
     "number": 160,
